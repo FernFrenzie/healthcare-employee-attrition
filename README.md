@@ -1,4 +1,7 @@
 # healthcare-employee-attrition
+ISOM 835 – Final Project
+Team: Chelsea Mower and Jules Ditri
+Suffolk University | Fall 2026
 ISOM 835 Final Project – Historical Classification of Healthcare Employee Attrition
 ## Notebook Access
 
