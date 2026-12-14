@@ -51,14 +51,6 @@
 
 **Our analysis includes data cleaning, a stratified train-test split, preprocessing pipelines, baseline classification, model comparison, hyperparameter tuning, calibration assessment, SHAP interpretation, and subgroup error analysis.**
 
-##  Project Files
-
-**Notebook: ISOM835FinalProject.ipynb**
-
-**Decision Memo: Final_Project_Memo.pdf**
-
-**Visualizations: See the visualizations/ folder.**
-
 ## Limitations
 
 This project uses synthetic, cross-sectional data and focuses on historical classification. The analysis does not establish causation or demonstrate that the model can predict future employee departures. Subgroup results should be interpreted cautiously because some groups contain relatively few attrition cases. Additional validation using real, longitudinal healthcare workforce data would be necessary before drawing operational conclusions.
@@ -67,6 +59,13 @@ This project uses synthetic, cross-sectional data and focuses on historical clas
 
 ChatGPT was used to assist with aspects of project development, including troubleshooting code and GitHub creation. The project team reviewed the analysis and outputs.
 
+#  Project Files
+
 ## Notebook Access
 
 [Open the Google Colab Notebook](https://colab.research.google.com/drive/1B7bd1Wxju-ACf7yGMLFU93wPjeLCr6i1)
+**Decision Memo: Final_Project_Memo.pdf**
+
+**Visualizations: See the visualizations/ folder.**
+
+
