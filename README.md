@@ -61,11 +61,11 @@
 
 ## Limitations
 
-** This project uses synthetic, cross-sectional data and focuses on historical classification. The analysis does not establish causation or demonstrate that the model can predict future employee departures. Subgroup results should be interpreted cautiously because some groups contain relatively few attrition cases. Additional validation using real, longitudinal healthcare workforce data would be necessary before drawing operational conclusions.**
+This project uses synthetic, cross-sectional data and focuses on historical classification. The analysis does not establish causation or demonstrate that the model can predict future employee departures. Subgroup results should be interpreted cautiously because some groups contain relatively few attrition cases. Additional validation using real, longitudinal healthcare workforce data would be necessary before drawing operational conclusions.
 
 ## AI Use Disclosure
 
-** ChatGPT was used to assist with aspects of project development, including troubleshooting code and GitHub creation. The project team reviewed the analysis and outputs.**
+ChatGPT was used to assist with aspects of project development, including troubleshooting code and GitHub creation. The project team reviewed the analysis and outputs.
 
 ## Notebook Access
 
